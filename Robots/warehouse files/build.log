@@ -1,0 +1,17 @@
+{
+  "mode": "draft",
+  "device": "OPTIX",
+  "renders": [
+    {
+      "view": "Hero_Interior",
+      "file": "GLB_Hero_Interior_Check.png",
+      "resolution": [
+        1000,
+        650
+      ],
+      "samples": 24,
+      "seconds": 2.99,
+      "bytes": 850183
+    }
+  ]
+}

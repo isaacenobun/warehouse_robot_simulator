@@ -1,0 +1,20 @@
+# Centrale Markthal — validation summary
+
+Status: **PASS**
+
+- Native scene: 31/31 checks passed in a fresh Blender 5.2.0 LTS process.
+- GLB reimport: 29/29 checks passed in another fresh process.
+- Architecture: 81 named mesh objects; 207,452 triangles; 16 materials.
+- Nominal foundation: 70.000 × 100.000 m.
+- Whole architecture with projections: 71.300 × 101.380 × 28.175 m.
+- Structural counts: 16 full-width roof frames, eight braces and three gallery levels at each short wall.
+- Native office glazing: 192/192 first-hit rays reached the explicitly targeted office glass. No obstruction objects were skipped. Every ray is recorded in office_pane_checks.json.
+- GLB: every object's name, triangle count and bounds matched; materials and UVs retained; four PNG images embedded; no external buffer/image URIs.
+- Native final previews: three 1800 × 1160 PNGs. An additional GLB import check image is included. PNG CRCs and decompressed pixel lengths pass.
+- Asset hashes were compared to the hashes recorded by the fresh-session validators before packaging.
+
+Visual review of the original delivered previews covered the hero roof rhythm, clear hall floor, grouped side windows and heaters, end galleries, stair and clock, and the gabled exterior shell. The GLB preview retains brick texture and geometry, while the native floor has richer procedural variation. See README for inferred heights, simplified corners/unseen rooms, masonry bond approximation and other limits.
+
+This is an architectural visualization study. Passing these tests does not certify measured fidelity, structural safety, watertight topology, or compatibility with untested engines.
+
+The ZIP is verified by package_markthal.py after creation; its archive result is in PACKAGE_VERIFICATION.json next to the ZIP.

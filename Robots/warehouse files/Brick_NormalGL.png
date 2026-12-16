@@ -1,0 +1,138 @@
+"""Run native and GLB in SEPARATE factory-startup processes. Writes independent evidence."""
+import bpy, sys, json, math, struct, hashlib
+from datetime import datetime, timezone
+from mathutils import Vector
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else ['native']
+mode=args[0]
+assert mode in ('native','glb')
+checks=[]
+def check(name,condition,details=None):
+    checks.append({'check':name,'pass':bool(condition),'details':details})
+def bounds(objects):
+    vv=[o.matrix_world@Vector(c) for o in objects for c in o.bound_box]
+    mn=[min(v[i] for v in vv) for i in range(3)]
+    mx=[max(v[i] for v in vv) for i in range(3)]
+    return {'min':mn,'max':mx,'size':[mx[i]-mn[i] for i in range(3)]}
+
+if mode=='native':
+    bpy.ops.wm.open_mainfile(filepath=str(ROOT/'Centrale_Markthal.blend'))
+    objects=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.get('asset_role')=='architecture']
+else:
+    bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
+    bpy.ops.import_scene.gltf(filepath=str(ROOT/'Centrale_Markthal.glb'))
+    objects=[o for o in bpy.context.scene.objects if o.type=='MESH']
+    raw=(ROOT/'Centrale_Markthal.glb').read_bytes()
+    magic,version,length=struct.unpack_from('<4sII',raw)
+    jlen,jtype=struct.unpack_from('<II',raw,12)
+    gltf=json.loads(raw[20:20+jlen])
+    check('GLB header and declared length',magic==b'glTF' and version==2 and length==len(raw))
+    check('GLB images embedded',len(gltf.get('images',[]))==4 and all('bufferView' in im and 'uri' not in im for im in gltf.get('images',[])),len(gltf.get('images',[])))
+    check('GLB buffers embedded',all('uri' not in b for b in gltf.get('buffers',[])))
+    check('GLB exports no presentation cameras or lights',not gltf.get('cameras') and not gltf.get('extensions',{}).get('KHR_lights_punctual'))
+
+byname={o.name:o for o in objects}
+bb=bounds(objects)
+manifest=json.loads((ROOT/'reports'/'build_manifest.json').read_text())
+check('Architecture object count matches builder',len(objects)==manifest['architecture_objects'],len(objects))
+check('Sane object count under 200',len(objects)<200,len(objects))
+check('Exact named objects survive',set(byname)==set(manifest['objects']),sorted(set(manifest['objects'])-set(byname)))
+foundation=byname['Foundation | 70m x 100m']
+fb=bounds([foundation])
+check('Official main footprint 70 x 100 metres',abs(fb['size'][0]-70)<.001 and abs(fb['size'][1]-100)<.001,fb)
+check('Whole asset bounds plausible with projections',70<=bb['size'][0]<73 and 100<=bb['size'][1]<105 and 26<bb['size'][2]<30,bb)
+frames=[o for o in objects if o.name.startswith('Roof Frame ')]
+check('Sixteen roof trusses',len(frames)==16,len(frames))
+check('Every roof frame spans full width',all(bounds([o])['size'][0]>=69.99 for o in frames))
+for end in ('Front','Rear'):
+    braces=[o for o in objects if o.name.startswith(end+' | Vertical brace')]
+    galleries=[o for o in objects if o.name.startswith(end+' | Gallery')]
+    check(end+' has eight vertical braces',len(braces)==8,len(braces))
+    check(end+' has three galleries',len(galleries)==3,len(galleries))
+for name in ('Rear | ceremonial split stair and landing','Front | exposed gable clock','Rear | exposed gable clock',
+             'Roof | 15 full-width translucent skylight strips'):
+    check('Hero feature: '+name,name in byname)
+invalid=[]; zeroarea=0; triangles=0; vertices=0
+materials=set(); object_stats={}
+for obj in objects:
+    mesh=obj.data
+    vertices+=len(mesh.vertices)
+    mesh.calc_loop_triangles()
+    triangles+=len(mesh.loop_triangles)
+    for v in mesh.vertices:
+        if not all(math.isfinite(c) for c in v.co): invalid.append(obj.name); break
+    zeroarea+=sum(1 for t in mesh.loop_triangles if t.area<1e-10)
+    materials.update(m.name for m in mesh.materials if m)
+    object_stats[obj.name]={'vertices':len(mesh.vertices),'triangles':len(mesh.loop_triangles),
+                          'bounds':bounds([obj]),'materials':sorted(m.name for m in mesh.materials if m)}
+check('All vertex positions finite',not invalid,invalid)
+check('No empty meshes',all(len(o.data.vertices)>0 and len(o.data.polygons)>0 for o in objects))
+check('No degenerate triangles',zeroarea==0,zeroarea)
+check('Material coverage retained',materials==set(manifest['materials']),sorted(materials))
+check('All meshes have metric UV maps',all(len(o.data.uv_layers)>0 for o in objects))
+check('No absolute missing texture dependencies',all(im.packed_file or im.source!='FILE' for im in bpy.data.images if im.name!='Render Result'))
+check('Triangle count under 1 million',triangles<1000000,triangles)
+if mode=='native':
+    check('Metre scene units',bpy.context.scene.unit_settings.scale_length==1)
+    check('Four storeys metadata',bpy.context.scene.get('storeys')==4)
+    check('Named architectural collections',all(n in bpy.data.collections for n in (
+        '02_Long_Walls_Offices','04_Roof_Steel_16_Frames','06_Galleries_Braces','08_Corner_Stair_Towers')))
+    check('Live procedural brick shaders retained',all(any(n.type=='TEX_BRICK' for n in bpy.data.materials[name].node_tree.nodes)
+        for name in ('Brick | yellow glazed interior','Brick | weathered ochre exterior')))
+    check('Materials use native shader output',all(m.node_tree.nodes['Material Output'].inputs['Surface'].links[0].from_node.name=='NATIVE_PROCEDURAL'
+        for m in bpy.data.materials if m.name in materials))
+    # Explicitly target the two office-window assemblies, not arbitrary windows
+    # or stair-bay objects. Keep FIRST-hit ray casting: an occluding stair core,
+    # wall, frame, or other object must fail, never be skipped/reclassified.
+    sc=bpy.context.scene; dg=bpy.context.evaluated_depsgraph_get()
+    samples=[]
+    for side in (-1,1):
+        side_name='West' if side==-1 else 'East'
+        expected=side_name+' | 16 triple office groups x 2 levels'
+        check(side_name+' office assembly classification',expected in byname and byname[expected].get('groups_per_level')==16
+              and byname[expected].get('levels')==2 and byname[expected].get('windows_per_group')==3)
+        for bay,y in enumerate([-46.875+i*6.25 for i in range(16)],1):
+            for level,z in enumerate((6.45,10.55),1):
+                for pane,dy in enumerate((-1.17,0,1.17),1):
+                    origin=Vector((side*31.9,y+dy+.15,z+.15))
+                    hit,loc,norm,face,obj,matrix=sc.ray_cast(dg,origin,Vector((side,0,0)),distance=1.0)
+                    material=None
+                    if hit and obj.type=='MESH' and 0<=face<len(obj.data.polygons):
+                        material=obj.data.materials[obj.data.polygons[face].material_index].name
+                    passed=hit and obj.name==expected and material=='Glass | office windows' and abs(loc.x-side*32.66)<.04
+                    samples.append({'side':side_name,'bay':bay,'level':level,'pane':pane,'origin_m':list(origin),
+                        'expected_object':expected,'first_hit_object':obj.name if hit else None,
+                        'first_hit_material':material,'hit_m':list(loc) if hit else None,'pass':bool(passed)})
+    failures=[s for s in samples if not s['pass']]
+    (ROOT/'reports'/'office_pane_checks.json').write_text(json.dumps({
+        'test':'Unfiltered first-hit scene rays to 192 independently identified office panes',
+        'sample_count':len(samples),'failure_count':len(failures),'samples':samples},indent=2),encoding='utf-8')
+    check('192 office panes fitted in real wall openings',len(samples)==192 and not failures,
+          {'targeted':len(samples),'passed':len(samples)-len(failures),'failures':failures,
+           'full_evidence':'office_pane_checks.json','stair_bay_objects_are_targets':False,
+           'occluding_objects_ignored':False})
+    check('No intermediate roof columns on central floor',all(not o.name.startswith('Roof Frame') or bounds([o])['min'][2]>15 for o in objects))
+else:
+    native=json.loads((ROOT/'reports'/'validation_native.json').read_text())
+    check('Native validation already passed',native['status']=='PASS')
+    check('GLB triangle count matches native',triangles==native['triangles'],[triangles,native['triangles']])
+    mismatches=[]
+    for name,st in object_stats.items():
+        orig=native['objects'][name]
+        if st['triangles']!=orig['triangles'] or any(abs(st['bounds'][k][i]-orig['bounds'][k][i])>.002 for k in ('min','max') for i in range(3)):
+            mismatches.append(name)
+    check('Every object geometry count and bounds match native',not mismatches,mismatches)
+report={'mode':mode,'status':'PASS' if all(c['pass'] for c in checks) else 'FAIL',
+        'validated_utc':datetime.now(timezone.utc).isoformat(),
+        'source_file':'Centrale_Markthal.'+('blend' if mode=='native' else 'glb'),
+        'source_sha256':hashlib.sha256((ROOT/('Centrale_Markthal.'+('blend' if mode=='native' else 'glb'))).read_bytes()).hexdigest(),
+        'blender_version':bpy.app.version_string,'fresh_process':True,'architecture_objects':len(objects),
+        'vertices':vertices,'triangles':triangles,'bounds_m':bb,'materials':sorted(materials),
+        'checks':checks,'objects':object_stats,
+        'limits':'Geometric/data validation only; does not establish survey accuracy or structural engineering safety. Architectural assemblies contain intentionally separate, touching/intersecting mesh islands.'}
+(ROOT/'reports'/('validation_'+mode+'.json')).write_text(json.dumps(report,indent=2),encoding='utf-8')
+for c in checks:
+    if not c['pass']: print('FAILED:',c,flush=True)
+print('MARKTHAL_'+mode.upper()+'_VALIDATION_'+report['status'],len(checks),'checks',flush=True)
+if report['status']!='PASS': raise RuntimeError('Validation failed; see report')

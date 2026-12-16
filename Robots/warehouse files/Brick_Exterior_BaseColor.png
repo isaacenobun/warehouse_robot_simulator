@@ -1,0 +1,97 @@
+"""Package only verified, current assets. Runs in Blender or standard Python."""
+from pathlib import Path
+import json, hashlib, zipfile, struct, zlib
+from datetime import datetime, timezone
+ROOT=Path(__file__).resolve().parents[1]
+REPORTS=ROOT/'reports'
+def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+def png_info(path):
+    raw=path.read_bytes()
+    assert raw[:8]==b'\x89PNG\r\n\x1a\n',f'Invalid PNG {path}'
+    offset=8; idat=bytearray(); info=None; ended=False
+    while offset<len(raw):
+        length=struct.unpack_from('>I',raw,offset)[0]
+        kind=raw[offset+4:offset+8]; data=raw[offset+8:offset+8+length]
+        crc=struct.unpack_from('>I',raw,offset+8+length)[0]
+        assert zlib.crc32(kind+data)&0xffffffff==crc,f'PNG CRC failed: {path}'
+        if kind==b'IHDR': info=struct.unpack('>IIBBBBB',data)
+        if kind==b'IDAT': idat.extend(data)
+        if kind==b'IEND': ended=True; break
+        offset+=12+length
+    assert ended and info and idat,f'Truncated PNG {path}'
+    w,h,depth,color,compression,filter_method,interlace=info
+    assert interlace==0 and depth in (8,16)
+    channels={0:1,2:3,4:2,6:4}[color]
+    decoded=zlib.decompress(idat)
+    assert len(decoded)==h*(1+w*channels*(depth//8)),f'PNG pixel data mismatch {path}'
+    return {'width':w,'height':h,'bit_depth':depth,'crc_and_pixel_data':'PASS'}
+
+native=json.loads((REPORTS/'validation_native.json').read_text())
+glb=json.loads((REPORTS/'validation_glb.json').read_text())
+for r in (native,glb):
+    assert r['status']=='PASS',f"{r['mode']} validation failed"
+    assert sha(ROOT/r['source_file'])==r['source_sha256'],f"Stale {r['mode']} validation"
+assert native['triangles']==glb['triangles'] and native['architecture_objects']==glb['architecture_objects']
+pane=json.loads((REPORTS/'office_pane_checks.json').read_text())
+assert pane['sample_count']==192 and pane['failure_count']==0
+preview_names=['Hero_Interior.png','Exterior.png','Gallery_Detail.png','GLB_Hero_Interior_Check.png']
+previews={}
+for name in preview_names:
+    p=ROOT/'previews'/name
+    previews[name]=png_info(p)
+    if not name.startswith('GLB_'):
+        assert previews[name]['width']==1800 and previews[name]['height']==1160
+        assert p.stat().st_mtime>=(ROOT/'Centrale_Markthal.blend').stat().st_mtime,'Preview predates blend'
+for p in (ROOT/'textures').glob('*.png'): png_info(p)
+summary=f'''# Centrale Markthal — validation summary
+
+Status: **PASS**
+
+- Native scene: {sum(c['pass'] for c in native['checks'])}/{len(native['checks'])} checks passed in a fresh Blender {native['blender_version']} process.
+- GLB reimport: {sum(c['pass'] for c in glb['checks'])}/{len(glb['checks'])} checks passed in another fresh process.
+- Architecture: {native['architecture_objects']} named mesh objects; {native['triangles']:,} triangles; {len(native['materials'])} materials.
+- Nominal foundation: 70.000 × 100.000 m.
+- Whole architecture with projections: {native['bounds_m']['size'][0]:.3f} × {native['bounds_m']['size'][1]:.3f} × {native['bounds_m']['size'][2]:.3f} m.
+- Structural counts: 16 full-width roof frames, eight braces and three gallery levels at each short wall.
+- Native office glazing: 192/192 first-hit rays reached the explicitly targeted office glass. No obstruction objects were skipped. Every ray is recorded in office_pane_checks.json.
+- GLB: every object's name, triangle count and bounds matched; materials and UVs retained; four PNG images embedded; no external buffer/image URIs.
+- Native final previews: three 1800 × 1160 PNGs. An additional GLB import check image is included. PNG CRCs and decompressed pixel lengths pass.
+- Asset hashes were compared to the hashes recorded by the fresh-session validators before packaging.
+
+Visual review of the original delivered previews covered the hero roof rhythm, clear hall floor, grouped side windows and heaters, end galleries, stair and clock, and the gabled exterior shell. The GLB preview retains brick texture and geometry, while the native floor has richer procedural variation. See README for inferred heights, simplified corners/unseen rooms, masonry bond approximation and other limits.
+
+This is an architectural visualization study. Passing these tests does not certify measured fidelity, structural safety, watertight topology, or compatibility with untested engines.
+
+The ZIP is verified by package_markthal.py after creation; its archive result is in PACKAGE_VERIFICATION.json next to the ZIP.
+'''
+(REPORTS/'VALIDATION_SUMMARY.md').write_text(summary,encoding='utf-8')
+report_names=['build_manifest.json','export_details.json','validation_native.json','validation_glb.json',
+              'office_pane_checks.json','render_final.json','render_glb.json','VALIDATION_SUMMARY.md',
+              'build.log','validation_native.log','validation_glb.log','render_final.log','render_glb.log']
+relative=['Centrale_Markthal.blend','Centrale_Markthal.glb','README.md','Rebuild.ps1']
+relative += ['previews/'+n for n in preview_names]
+relative += ['reports/'+n for n in report_names]
+relative += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'scripts').glob('*.py'))]
+relative += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT/'textures').glob('*.png'))]
+for rel in relative:
+    assert (ROOT/rel).is_file() and (ROOT/rel).stat().st_size>0,rel
+manifest={'generated_utc':datetime.now(timezone.utc).isoformat(),'asset':'Centrale Markthal',
+          'native_validation':'PASS','glb_validation':'PASS','previews':previews,
+          'files':{rel:{'bytes':(ROOT/rel).stat().st_size,'sha256':sha(ROOT/rel)} for rel in relative}}
+(ROOT/'PACKAGE_MANIFEST.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
+relative.append('PACKAGE_MANIFEST.json')
+archive=ROOT/'Centrale_Markthal_Complete.zip'
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for rel in relative: z.write(ROOT/rel,arcname='Centrale_Markthal/'+rel)
+with zipfile.ZipFile(archive) as z:
+    assert z.testzip() is None,'ZIP CRC failure'
+    expected={'Centrale_Markthal/'+rel for rel in relative}
+    assert set(z.namelist())==expected and len(z.namelist())==len(expected),'ZIP entry mismatch'
+    for rel in relative:
+        assert hashlib.sha256(z.read('Centrale_Markthal/'+rel)).hexdigest()==sha(ROOT/rel),'Archived hash mismatch: '+rel
+result={'status':'PASS','archive':archive.name,'bytes':archive.stat().st_size,'sha256':sha(archive),
+        'members':len(relative),'crc_check':'PASS','exact_entry_check':'PASS','all_archived_hashes_match':'PASS',
+        'native_source_hash_matches':True,'glb_source_hash_matches':True,'preview_png_validation':previews,
+        'excluded_work_files':['.build_temp','*.blend1','*_draft.png'],'generated_utc':datetime.now(timezone.utc).isoformat()}
+(ROOT/'PACKAGE_VERIFICATION.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+print('MARKTHAL_PACKAGE_VERIFIED',json.dumps(result,indent=2),flush=True)

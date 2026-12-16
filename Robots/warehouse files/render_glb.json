@@ -1,0 +1,3847 @@
+{
+  "test": "Unfiltered first-hit scene rays to 192 independently identified office panes",
+  "sample_count": 192,
+  "failure_count": 0,
+  "samples": [
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -47.89500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -47.89500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -46.724998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -46.724998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -45.55500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -45.55500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -47.89500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -47.89500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -46.724998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -46.724998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 1,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -45.55500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -45.55500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -41.64500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -41.64500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -40.474998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -40.474998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -39.30500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -39.30500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -41.64500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -41.64500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -40.474998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -40.474998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 2,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -39.30500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -39.30500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -35.39500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -35.39500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -34.224998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -34.224998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -33.05500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -33.05500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -35.39500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -35.39500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -34.224998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -34.224998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 3,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -33.05500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -33.05500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -29.145000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -29.145000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -27.975000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -27.975000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -26.80500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -26.80500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -29.145000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -29.145000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -27.975000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -27.975000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 4,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -26.80500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -26.80500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -22.895000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -22.895000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -21.725000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -21.725000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -20.55500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -20.55500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -22.895000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -22.895000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -21.725000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -21.725000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 5,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -20.55500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -20.55500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -16.645000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -16.645000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -15.475000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -15.475000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -14.305000305175781,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -14.305000305175781,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -16.645000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -16.645000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -15.475000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -15.475000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 6,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -14.305000305175781,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -14.305000305175781,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -10.395000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -10.395000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -9.225000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -9.225000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -8.055000305175781,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -8.055000305175781,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -10.395000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -10.395000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -9.225000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -9.225000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 7,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -8.055000305175781,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -8.055000305175781,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -4.144999980926514,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -4.144999980926514,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -2.9749999046325684,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -2.9749999046325684,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -1.8049999475479126,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -1.8049999475479126,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        -4.144999980926514,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -4.144999980926514,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        -2.9749999046325684,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -2.9749999046325684,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 8,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        -1.8049999475479126,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        -1.8049999475479126,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        2.1050000190734863,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        2.1050000190734863,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        3.2750000953674316,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        3.2750000953674316,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        4.445000171661377,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        4.445000171661377,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        2.1050000190734863,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        2.1050000190734863,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        3.2750000953674316,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        3.2750000953674316,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 9,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        4.445000171661377,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        4.445000171661377,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        8.354999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        8.354999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        9.524999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        9.524999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        10.694999694824219,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        10.694999694824219,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        8.354999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        8.354999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        9.524999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        9.524999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 10,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        10.694999694824219,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        10.694999694824219,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        14.604999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        14.604999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        15.774999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        15.774999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        16.94499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        16.94499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        14.604999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        14.604999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        15.774999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        15.774999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 11,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        16.94499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        16.94499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        20.854999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        20.854999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        22.024999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        22.024999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        23.19499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        23.19499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        20.854999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        20.854999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        22.024999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        22.024999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 12,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        23.19499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        23.19499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        27.104999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        27.104999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        28.274999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        28.274999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        29.44499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        29.44499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        27.104999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        27.104999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        28.274999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        28.274999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 13,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        29.44499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        29.44499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        33.35499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        33.35499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        34.525001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        34.525001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        35.69499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        35.69499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        33.35499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        33.35499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        34.525001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        34.525001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 14,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        35.69499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        35.69499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        39.60499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        39.60499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        40.775001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        40.775001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        41.94499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        41.94499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        39.60499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        39.60499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        40.775001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        40.775001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 15,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        41.94499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        41.94499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        45.85499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        45.85499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        47.025001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        47.025001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        48.19499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        48.19499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        -31.899999618530273,
+        45.85499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        45.85499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        -31.899999618530273,
+        47.025001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        47.025001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "West",
+      "bay": 16,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        -31.899999618530273,
+        48.19499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_object": "West | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        -32.638999938964844,
+        48.19499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -47.89500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -47.89500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -46.724998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -46.724998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -45.55500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -45.55500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -47.89500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -47.89500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -46.724998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -46.724998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 1,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -45.55500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -45.55500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -41.64500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -41.64500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -40.474998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -40.474998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -39.30500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -39.30500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -41.64500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -41.64500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -40.474998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -40.474998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 2,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -39.30500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -39.30500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -35.39500045776367,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -35.39500045776367,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -34.224998474121094,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -34.224998474121094,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -33.05500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -33.05500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -35.39500045776367,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -35.39500045776367,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -34.224998474121094,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -34.224998474121094,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 3,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -33.05500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -33.05500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -29.145000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -29.145000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -27.975000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -27.975000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -26.80500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -26.80500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -29.145000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -29.145000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -27.975000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -27.975000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 4,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -26.80500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -26.80500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -22.895000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -22.895000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -21.725000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -21.725000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -20.55500030517578,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -20.55500030517578,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -22.895000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -22.895000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -21.725000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -21.725000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 5,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -20.55500030517578,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -20.55500030517578,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -16.645000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -16.645000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -15.475000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -15.475000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -14.305000305175781,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -14.305000305175781,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -16.645000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -16.645000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -15.475000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -15.475000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 6,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -14.305000305175781,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -14.305000305175781,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -10.395000457763672,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -10.395000457763672,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -9.225000381469727,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -9.225000381469727,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -8.055000305175781,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -8.055000305175781,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -10.395000457763672,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -10.395000457763672,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -9.225000381469727,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -9.225000381469727,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 7,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -8.055000305175781,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -8.055000305175781,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -4.144999980926514,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -4.144999980926514,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -2.9749999046325684,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -2.9749999046325684,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -1.8049999475479126,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -1.8049999475479126,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        -4.144999980926514,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -4.144999980926514,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        -2.9749999046325684,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -2.9749999046325684,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 8,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        -1.8049999475479126,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        -1.8049999475479126,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        2.1050000190734863,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        2.1050000190734863,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        3.2750000953674316,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        3.2750000953674316,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        4.445000171661377,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        4.445000171661377,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        2.1050000190734863,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        2.1050000190734863,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        3.2750000953674316,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        3.2750000953674316,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 9,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        4.445000171661377,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        4.445000171661377,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        8.354999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        8.354999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        9.524999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        9.524999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        10.694999694824219,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        10.694999694824219,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        8.354999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        8.354999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        9.524999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        9.524999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 10,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        10.694999694824219,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        10.694999694824219,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        14.604999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        14.604999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        15.774999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        15.774999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        16.94499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        16.94499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        14.604999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        14.604999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        15.774999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        15.774999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 11,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        16.94499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        16.94499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        20.854999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        20.854999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        22.024999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        22.024999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        23.19499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        23.19499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        20.854999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        20.854999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        22.024999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        22.024999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 12,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        23.19499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        23.19499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        27.104999542236328,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        27.104999542236328,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        28.274999618530273,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        28.274999618530273,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        29.44499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        29.44499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        27.104999542236328,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        27.104999542236328,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        28.274999618530273,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        28.274999618530273,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 13,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        29.44499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        29.44499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        33.35499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        33.35499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        34.525001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        34.525001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        35.69499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        35.69499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        33.35499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        33.35499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        34.525001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        34.525001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 14,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        35.69499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        35.69499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        39.60499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        39.60499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        40.775001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        40.775001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        41.94499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        41.94499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        39.60499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        39.60499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        40.775001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        40.775001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 15,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        41.94499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        41.94499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 1,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        45.85499954223633,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        45.85499954223633,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 1,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        47.025001525878906,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        47.025001525878906,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 1,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        48.19499969482422,
+        6.599999904632568
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        48.19499969482422,
+        6.599999904632568
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 2,
+      "pane": 1,
+      "origin_m": [
+        31.899999618530273,
+        45.85499954223633,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        45.85499954223633,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 2,
+      "pane": 2,
+      "origin_m": [
+        31.899999618530273,
+        47.025001525878906,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        47.025001525878906,
+        10.699999809265137
+      ],
+      "pass": true
+    },
+    {
+      "side": "East",
+      "bay": 16,
+      "level": 2,
+      "pane": 3,
+      "origin_m": [
+        31.899999618530273,
+        48.19499969482422,
+        10.699999809265137
+      ],
+      "expected_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_object": "East | 16 triple office groups x 2 levels",
+      "first_hit_material": "Glass | office windows",
+      "hit_m": [
+        32.638999938964844,
+        48.19499969482422,
+        10.699999809265137
+      ],
+      "pass": true
+    }
+  ]
+}

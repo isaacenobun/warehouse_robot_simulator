@@ -1,0 +1,12 @@
+{
+  "image_workflow": "Blender image export NONE; existing procedural PNGs embedded directly in GLB buffer views",
+  "embedded_images": [
+    "Brick_Interior_BaseColor.png",
+    "Brick_Exterior_BaseColor.png",
+    "Brick_NormalGL.png",
+    "Brick_ORM.png"
+  ],
+  "project_temp": ".build_temp",
+  "glb_bytes": 19154804,
+  "external_uris": false
+}

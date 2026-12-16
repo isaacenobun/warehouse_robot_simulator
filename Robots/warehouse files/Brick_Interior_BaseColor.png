@@ -1,0 +1,53 @@
+"""Render saved native scene. Optional arguments after --: draft or final, then view names."""
+import bpy, json, sys, time
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
+draft='draft' in args
+bpy.ops.wm.open_mainfile(filepath=str(ROOT/'Centrale_Markthal.blend'))
+sc=bpy.context.scene
+glb='glb' in args
+if glb:
+    for obj in list(sc.objects):
+        if obj.get('asset_role')=='architecture': bpy.data.objects.remove(obj,do_unlink=True)
+    bpy.ops.import_scene.gltf(filepath=str(ROOT/'Centrale_Markthal.glb'))
+device='CPU'
+try:
+    prefs=bpy.context.preferences.addons['cycles'].preferences
+    prefs.compute_device_type='OPTIX'
+    prefs.get_devices()
+    for d in prefs.devices:
+        d.use=d.type=='OPTIX'
+    if any(d.use for d in prefs.devices):
+        sc.cycles.device='GPU'; device='OPTIX'
+except Exception as exc:
+    print('GPU fallback:',exc,flush=True)
+sc.cycles.samples=24 if draft else 96
+sc.cycles.adaptive_threshold=.04 if draft else .012
+sc.render.resolution_x=1000 if draft else 1800
+sc.render.resolution_y=650 if draft else 1160
+views=[('Hero_Interior','Camera | Hero interior',.6),
+       ('Exterior','Camera | Exterior',-.15),
+       ('Gallery_Detail','Camera | Gallery detail',.6)]
+chosen=[a for a in args if a not in ('draft','final','glb')]
+if chosen: views=[v for v in views if v[0] in chosen]
+assert views,'No recognized view selected'
+report={'mode':'draft' if draft else 'final','device':device,'renders':[]}
+for filename,camera,exposure in views:
+    sc.camera=bpy.data.objects[camera]
+    sc.view_settings.exposure=exposure
+    path=ROOT/'previews'/('GLB_'+filename+'_Check.png' if glb else ((filename+'_draft' if draft else filename)+'.png'))
+    sc.render.filepath=str(path)
+    start=time.time()
+    bpy.ops.render.render(write_still=True)
+    report['renders'].append({'view':filename,'file':path.name,'resolution':[sc.render.resolution_x,sc.render.resolution_y],
+                              'samples':sc.cycles.samples,'seconds':round(time.time()-start,2),
+                              'bytes':path.stat().st_size})
+    print('RENDER_OK',filename,path.stat().st_size,flush=True)
+out=ROOT/'reports'/('render_glb.json' if glb else ('render_draft.json' if draft else 'render_final.json'))
+if out.exists():
+    old=json.loads(out.read_text())
+    old['renders']=[v for v in old.get('renders',[]) if v['view'] not in {r['view'] for r in report['renders']}]
+    report['renders']=old['renders']+report['renders']
+out.write_text(json.dumps(report,indent=2),encoding='utf-8')
+print('MARKTHAL_RENDER_OK',flush=True)

@@ -1,0 +1,180 @@
+PROJECT_TEMP C:\Users\Jim\Documents\Codex\3D Models\Centrale_Markthal\.build_temp
+C:\Users\Jim\Documents\Codex\3D Models\Centrale_Markthal\scripts\build_markthal.py:59: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+Assembling 81 architecture batches
+C:\Users\Jim\Documents\Codex\3D Models\Centrale_Markthal\scripts\build_markthal.py:603: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes=True; SC.world=world
+00:03.297  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Jim\.thumbnails\large\blender_5116_336a9eaa5b530b8cb0249e1d88272a08.png.png"
+Info: Saved as "Centrale_Markthal.blend"
+MARKTHAL_NATIVE_SAVED 81 objects
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+10:38:40 | INFO: Starting glTF 2.0 export
+10:38:40 | INFO: Extracting primitive: East | 8 air heaters louvres and scrolls | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: East | 16 triple office groups x 2 levels | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: East | exterior masonry | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: East | loading doors lintels and hoists | Mesh
+10:38:40 | INFO: Primitives created: 5
+10:38:40 | INFO: Extracting primitive: East | office floors canopy plinths | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: East | service pipes and suspended luminaires | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: East | upper walkway rail and ties | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: East | yellow brick office wall | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Exterior | gutters and downpipes | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Floor | side loading aprons and drainage joints | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Foundation | 70m x 100m | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front East | corner stair volume | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front East | stair bay glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front West | corner stair volume | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front West | stair bay glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front | end facade windows and entrance glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front | exposed gable clock | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front | gable coping entrance canopy | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Front | gabled masonry shell | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Gallery 01 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Front | Gallery 02 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Front | Gallery 03 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 01 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 02 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 03 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 04 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 05 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 06 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 07 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | Vertical brace 08 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Front | yellow interior gable lining | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear East | corner stair volume | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear East | stair bay glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear West | corner stair volume | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear West | stair bay glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear | ceremonial split stair and landing | Mesh
+10:38:40 | INFO: Primitives created: 6
+10:38:40 | INFO: Extracting primitive: Rear | end facade windows and entrance glazing | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear | exposed gable clock | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear | gable coping entrance canopy | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear | gabled masonry shell | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Gallery 01 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Rear | Gallery 02 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Rear | Gallery 03 | Mesh
+10:38:40 | INFO: Primitives created: 4
+10:38:40 | INFO: Extracting primitive: Rear | stair landing clock motif | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 01 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 02 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 03 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 04 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 05 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 06 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 07 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | Vertical brace 08 | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Rear | yellow interior gable lining | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 01 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 02 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 03 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 04 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 05 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 06 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 07 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 08 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 09 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 10 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 11 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 12 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 13 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 14 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 15 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof Frame 16 | 70m solid-web steel | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof | 15 full-width translucent skylight strips | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof | longitudinal I purlins and cross bracing | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof | opaque folded decking | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: Roof | skylight mullions and standing seams | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: West | 8 air heaters louvres and scrolls | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: West | 16 triple office groups x 2 levels | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: West | exterior masonry | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: West | loading doors lintels and hoists | Mesh
+10:38:40 | INFO: Primitives created: 5
+10:38:40 | INFO: Extracting primitive: West | office floors canopy plinths | Mesh
+10:38:40 | INFO: Primitives created: 3
+10:38:40 | INFO: Extracting primitive: West | service pipes and suspended luminaires | Mesh
+10:38:40 | INFO: Primitives created: 2
+10:38:40 | INFO: Extracting primitive: West | upper walkway rail and ties | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Extracting primitive: West | yellow brick office wall | Mesh
+10:38:40 | INFO: Primitives created: 1
+10:38:40 | INFO: Finished glTF 2.0 export in 0.3305246829986572 s
+
+MARKTHAL_BUILD_EXPORT_OK
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

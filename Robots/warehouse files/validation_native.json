@@ -1,0 +1,356 @@
+{
+  "asset": "Centrale Markthal",
+  "nominal_footprint_m": [
+    70,
+    100
+  ],
+  "roof_trusses": 16,
+  "short_wall_braces_per_end": 8,
+  "short_wall_galleries_per_end": 3,
+  "skylight_strips": 15,
+  "architecture_objects": 81,
+  "materials": [
+    "Brick | weathered ochre exterior",
+    "Brick | yellow glazed interior",
+    "Clock | aged ivory hands",
+    "Concrete | gallery edges",
+    "Concrete | worn hall floor",
+    "Door | mustard painted timber",
+    "Glass | office windows",
+    "Glass | translucent roof",
+    "Heater | patinated olive metal",
+    "Metal | pale window frames",
+    "Recess | deep shadow",
+    "Roof | dark opaque decking",
+    "Steel | glazing bars",
+    "Steel | graphite riveted ribs",
+    "Stone | dark plinth",
+    "Tile | stair coping"
+  ],
+  "objects": {
+    "Foundation | 70m x 100m": {
+      "vertices": 16,
+      "polygons": 12
+    },
+    "Floor | side loading aprons and drainage joints": {
+      "vertices": 128,
+      "polygons": 96
+    },
+    "West | yellow brick office wall": {
+      "vertices": 1752,
+      "polygons": 1314
+    },
+    "West | exterior masonry": {
+      "vertices": 1064,
+      "polygons": 798
+    },
+    "West | office floors canopy plinths": {
+      "vertices": 184,
+      "polygons": 138
+    },
+    "East | yellow brick office wall": {
+      "vertices": 1752,
+      "polygons": 1314
+    },
+    "East | exterior masonry": {
+      "vertices": 1016,
+      "polygons": 762
+    },
+    "East | office floors canopy plinths": {
+      "vertices": 184,
+      "polygons": 138
+    },
+    "Front | gabled masonry shell": {
+      "vertices": 438,
+      "polygons": 329
+    },
+    "Front | yellow interior gable lining": {
+      "vertices": 438,
+      "polygons": 329
+    },
+    "Front | gable coping entrance canopy": {
+      "vertices": 40,
+      "polygons": 30
+    },
+    "Rear | gabled masonry shell": {
+      "vertices": 438,
+      "polygons": 329
+    },
+    "Rear | yellow interior gable lining": {
+      "vertices": 438,
+      "polygons": 329
+    },
+    "Rear | gable coping entrance canopy": {
+      "vertices": 40,
+      "polygons": 30
+    },
+    "Roof Frame 01 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 02 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 03 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 04 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 05 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 06 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 07 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 08 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 09 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 10 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 11 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 12 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 13 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 14 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 15 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof Frame 16 | 70m solid-web steel": {
+      "vertices": 1556,
+      "polygons": 1004
+    },
+    "Roof | longitudinal I purlins and cross bracing": {
+      "vertices": 648,
+      "polygons": 486
+    },
+    "Roof | opaque folded decking": {
+      "vertices": 256,
+      "polygons": 192
+    },
+    "Roof | 15 full-width translucent skylight strips": {
+      "vertices": 240,
+      "polygons": 180
+    },
+    "Roof | skylight mullions and standing seams": {
+      "vertices": 16192,
+      "polygons": 12144
+    },
+    "West | upper walkway rail and ties": {
+      "vertices": 932,
+      "polygons": 582
+    },
+    "East | upper walkway rail and ties": {
+      "vertices": 932,
+      "polygons": 582
+    },
+    "Front | Gallery 01": {
+      "vertices": 684,
+      "polygons": 432
+    },
+    "Front | Gallery 02": {
+      "vertices": 684,
+      "polygons": 432
+    },
+    "Front | Gallery 03": {
+      "vertices": 684,
+      "polygons": 432
+    },
+    "Front | Vertical brace 01": {
+      "vertices": 192,
+      "polygons": 144
+    },
+    "Front | Vertical brace 02": {
+      "vertices": 208,
+      "polygons": 156
+    },
+    "Front | Vertical brace 03": {
+      "vertices": 224,
+      "polygons": 168
+    },
+    "Front | Vertical brace 04": {
+      "vertices": 240,
+      "polygons": 180
+    },
+    "Front | Vertical brace 05": {
+      "vertices": 240,
+      "polygons": 180
+    },
+    "Front | Vertical brace 06": {
+      "vertices": 224,
+      "polygons": 168
+    },
+    "Front | Vertical brace 07": {
+      "vertices": 208,
+      "polygons": 156
+    },
+    "Front | Vertical brace 08": {
+      "vertices": 192,
+      "polygons": 144
+    },
+    "Rear | Gallery 01": {
+      "vertices": 704,
+      "polygons": 446
+    },
+    "Rear | Gallery 02": {
+      "vertices": 684,
+      "polygons": 432
+    },
+    "Rear | Gallery 03": {
+      "vertices": 684,
+      "polygons": 432
+    },
+    "Rear | Vertical brace 01": {
+      "vertices": 192,
+      "polygons": 144
+    },
+    "Rear | Vertical brace 02": {
+      "vertices": 208,
+      "polygons": 156
+    },
+    "Rear | Vertical brace 03": {
+      "vertices": 224,
+      "polygons": 168
+    },
+    "Rear | Vertical brace 04": {
+      "vertices": 240,
+      "polygons": 180
+    },
+    "Rear | Vertical brace 05": {
+      "vertices": 240,
+      "polygons": 180
+    },
+    "Rear | Vertical brace 06": {
+      "vertices": 224,
+      "polygons": 168
+    },
+    "Rear | Vertical brace 07": {
+      "vertices": 208,
+      "polygons": 156
+    },
+    "Rear | Vertical brace 08": {
+      "vertices": 192,
+      "polygons": 144
+    },
+    "Rear | ceremonial split stair and landing": {
+      "vertices": 1592,
+      "polygons": 1106
+    },
+    "Front | exposed gable clock": {
+      "vertices": 160,
+      "polygons": 110
+    },
+    "Rear | exposed gable clock": {
+      "vertices": 160,
+      "polygons": 110
+    },
+    "Rear | stair landing clock motif": {
+      "vertices": 160,
+      "polygons": 110
+    },
+    "Front West | corner stair volume": {
+      "vertices": 96,
+      "polygons": 72
+    },
+    "Front East | corner stair volume": {
+      "vertices": 96,
+      "polygons": 72
+    },
+    "Rear West | corner stair volume": {
+      "vertices": 80,
+      "polygons": 60
+    },
+    "Rear East | corner stair volume": {
+      "vertices": 96,
+      "polygons": 72
+    },
+    "West | 16 triple office groups x 2 levels": {
+      "vertices": 14912,
+      "polygons": 11184
+    },
+    "West | loading doors lintels and hoists": {
+      "vertices": 1752,
+      "polygons": 1314
+    },
+    "East | 16 triple office groups x 2 levels": {
+      "vertices": 14432,
+      "polygons": 10824
+    },
+    "East | loading doors lintels and hoists": {
+      "vertices": 1752,
+      "polygons": 1314
+    },
+    "Front | end facade windows and entrance glazing": {
+      "vertices": 6000,
+      "polygons": 4500
+    },
+    "Rear | end facade windows and entrance glazing": {
+      "vertices": 6000,
+      "polygons": 4500
+    },
+    "Front West | stair bay glazing": {
+      "vertices": 752,
+      "polygons": 564
+    },
+    "Front East | stair bay glazing": {
+      "vertices": 752,
+      "polygons": 564
+    },
+    "Rear West | stair bay glazing": {
+      "vertices": 752,
+      "polygons": 564
+    },
+    "Rear East | stair bay glazing": {
+      "vertices": 752,
+      "polygons": 564
+    },
+    "West | 8 air heaters louvres and scrolls": {
+      "vertices": 9728,
+      "polygons": 6272
+    },
+    "West | service pipes and suspended luminaires": {
+      "vertices": 564,
+      "polygons": 332
+    },
+    "East | 8 air heaters louvres and scrolls": {
+      "vertices": 9728,
+      "polygons": 6272
+    },
+    "East | service pipes and suspended luminaires": {
+      "vertices": 564,
+      "polygons": 332
+    },
+    "Exterior | gutters and downpipes": {
+      "vertices": 208,
+      "polygons": 124
+    }
+  }
+}
